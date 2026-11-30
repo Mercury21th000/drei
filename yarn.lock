@@ -2897,7 +2897,7 @@ __metadata:
     three: "npm:^0.151.0"
     three-mesh-bvh: "npm:^0.7.8"
     three-stdlib: "npm:^2.34.0"
-    troika-three-text: "npm:^0.52.0"
+    troika-three-text: "npm:^0.54.0"
     ts-node: "npm:^10.9.2"
     tunnel-rat: "npm:^0.1.2"
     typescript: "npm:^5.6.3"
@@ -12300,33 +12300,33 @@ __metadata:
   languageName: node
   linkType: hard
 
-"troika-three-text@npm:^0.52.0":
-  version: 0.52.0
-  resolution: "troika-three-text@npm:0.52.0"
+"troika-three-text@npm:^0.54.0":
+  version: 0.54.0
+  resolution: "troika-three-text@npm:0.54.0"
   dependencies:
     bidi-js: "npm:^1.0.2"
-    troika-three-utils: "npm:^0.52.0"
-    troika-worker-utils: "npm:^0.52.0"
+    troika-three-utils: "npm:^0.54.0"
+    troika-worker-utils: "npm:^0.54.0"
     webgl-sdf-generator: "npm:1.1.1"
   peerDependencies:
     three: ">=0.125.0"
-  checksum: 10c0/0e979bc7dc70b12ea36965f9302a533f718f86b29ef543cfc01539328d4e0e9dfb5bb9641b2521bd4926cf7d3ab79ab20183b0e662ccb3488aa2ca5396f9b44c
+  checksum: 10c0/38985958c174ffa6c6990d7a45eddbc5c7c9153e985cbe303a35d1378eb7e6895fd5f251d72a24833fbed32219f97c36b3510edde8e2d8141c2a6b59965eaae9
   languageName: node
   linkType: hard
 
-"troika-three-utils@npm:^0.52.0":
-  version: 0.52.0
-  resolution: "troika-three-utils@npm:0.52.0"
+"troika-three-utils@npm:^0.54.0":
+  version: 0.54.0
+  resolution: "troika-three-utils@npm:0.54.0"
   peerDependencies:
     three: ">=0.125.0"
-  checksum: 10c0/6fe5de1e9540bb8c79314a49aee47fdd6f9e739992a6a04b111b364efdd0a8b15af6786d12512edf5b1a2a5f3e324906489533c0645d4d2c70a95e5ddf27b04f
+  checksum: 10c0/1a85a11b3df7f06794484b0d9ecdfc2529893802b0b00ce3ac81a97b04c32c4277c6633a76117a0b398d1e38f0b447814c48f4e0f4ad0a61e1da2d7d98f357e6
   languageName: node
   linkType: hard
 
-"troika-worker-utils@npm:^0.52.0":
-  version: 0.52.0
-  resolution: "troika-worker-utils@npm:0.52.0"
-  checksum: 10c0/bcd776324ce3e941c1a913531cee6022c867b71bc2d6bb67f1eadf6df96fd4f865c51b90ac58fc5c0ae3346a4bd8360b0a52398864800a7a9c60473151d452d5
+"troika-worker-utils@npm:^0.54.0":
+  version: 0.54.0
+  resolution: "troika-worker-utils@npm:0.54.0"
+  checksum: 10c0/ad9b7a055be74ba8095ce08c33d8428721ebc33f0416a02279b202b27f3f7d3589b5a9b5e7a9e78f8760c44c85bde7088dee63ccae8b7961f2235cb959abbe0e
   languageName: node
   linkType: hard
 
